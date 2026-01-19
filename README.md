@@ -30,13 +30,7 @@ At home, I run a 76-device smart home. KNX backbone, Homey as the brain, and an 
 </p>
 
 <p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=grafana,unifi,blender&theme=dark" />
-  </a>
-</p>
-
-<p align="center">
-  <code>KNX</code> · <code>Homey</code> · <code>InfluxDB</code> · <code>n8n</code> · <code>Fusion 360</code> · <code>Bambu Lab</code> · <code>Streamlit</code>
+  <code>KNX</code> · <code>Homey</code> · <code>InfluxDB</code> · <code>Grafana</code> · <code>Fusion 360</code> · <code>Bambu Lab</code> · <code>Streamlit</code> · <code>UniFi</code>
 </p>
 
 <p align="center">
@@ -69,4 +63,10 @@ I'd rather ship something that works than plan something perfect.
 
 <p align="center">
   <sub>Gent, Belgium · Lean Six Sigma Green Belt · Probably automating something right now</sub>
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/stijn-de-maere-5a213087/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white" />
+  </a>
 </p>
