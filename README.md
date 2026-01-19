@@ -64,5 +64,5 @@ I'd rather ship something that works than plan something perfect.
 </p>
 
 <p align="center">
-  <sub>Gent, Belgium · Lean Six Sigma Green Belt · Probably automating something right now</sub>
+  <sub>Lokeren, Belgium · Probably automating something right now</sub>
 </p>
