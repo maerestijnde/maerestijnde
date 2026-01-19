@@ -9,7 +9,7 @@
 
 Started 14 years ago on the factory floor — ABB robots, Siemens PLCs, the occasional servo motor that decided to die at the worst possible moment. Somewhere along the way I picked up coding and never looked back.
 
-Now I build internal tools for plant maintenance. The kind that actually get used because they solve real problems: asset tracking, R&M dashboards, AI-powered documentation. We operate as "shadow IT" and we like it that way.
+Now I build internal tools for plant maintenance. The kind that actually get used because they solve real problems: asset tracking, R&M dashboards, AI-powered documentation.
 
 At home, I run a 76-device smart home. KNX backbone, Homey as the brain, and an ongoing battle to make the heat pump and solar battery cooperate.
 
