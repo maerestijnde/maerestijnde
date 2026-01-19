@@ -3,6 +3,8 @@
 **VT Specialist Data & R&M** @ Volvo Cars Gent  
 *From fixing robots at 3 AM to building the tools that prevent it*
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/stijn-de-maere-5a213087/)
+
 ---
 
 ### What I do
@@ -63,10 +65,4 @@ I'd rather ship something that works than plan something perfect.
 
 <p align="center">
   <sub>Gent, Belgium · Lean Six Sigma Green Belt · Probably automating something right now</sub>
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/stijn-de-maere-5a213087/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white" />
-  </a>
 </p>
