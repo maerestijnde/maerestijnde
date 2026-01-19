@@ -25,12 +25,22 @@ At home, I run a 76-device smart home. KNX backbone, Homey as the brain, and an 
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=grafana,postgres,github,vscode,raspberrypi&theme=dark" />
+    <img src="https://skillicons.dev/icons?i=vscode,obsidian,apple,github,raspberrypi,bash&theme=dark" />
   </a>
 </p>
 
 <p align="center">
-  <code>KNX</code> · <code>Homey</code> · <code>InfluxDB</code> · <code>n8n</code> · <code>ABB Robots</code> · <code>Siemens S7</code> · <code>TIA Portal</code>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=grafana,unifi,blender&theme=dark" />
+  </a>
+</p>
+
+<p align="center">
+  <code>KNX</code> · <code>Homey</code> · <code>InfluxDB</code> · <code>n8n</code> · <code>Fusion 360</code> · <code>Bambu Lab</code> · <code>Streamlit</code>
+</p>
+
+<p align="center">
+  <code>ABB Robots</code> · <code>Siemens S7</code> · <code>TIA Portal</code>
 </p>
 
 ---
